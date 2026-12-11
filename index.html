@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Shield Wall Valley</title>
+<meta name="description" content="Your army is gone. One soldier, a stick and a cooking pot are left to hold the valley. Call for backup!">
+<meta property="og:title" content="Shield Wall Valley">
+<meta property="og:description" content="Your army is gone. One soldier, a stick and a cooking pot are left to hold the valley. Call for backup!">
+<meta property="og:image" content="https://chrisli328.github.io/shield-wall-valley/share-wide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://chrisli328.github.io/shield-wall-valley/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){var r=document,u=["k_tan","k_sky","k_gold","k_red","k_card","k_dark","k_yellow","k_cream","k_panel","gear","looks","ribbon"],i=0,a=function(n,e){setTimeout(e,400*(n+1))};r.addEventListener("error",function(n){var e=n.target;if(!(!e||e.tagName!=="IMG"||!e.getAttribute("src"))){var t=+(e.dataset.r||0),o=e.getAttribute("src").split("?")[0];t>=4||a(t,function(){e.dataset.r=t+1,e.src=o+"?r="+(t+1)})}},!0),u.forEach(function(n){(function e(t){var o=new Image;o.onload=function(){t&&r.documentElement.style.setProperty("--u-"+n,"url(img/"+n+".webp?r="+t+")")},o.onerror=function(){t<4&&a(t,function(){e(t+1)})},o.src="img/"+n+".webp"+(t?"?r="+t:"")})(0)}),window.__font=new Promise(function(n){(function e(t){if(!window.FontFace)return n();new FontFace("Nunito","url(Nunito-wght.ttf"+(t?"?r="+t:"")+")",{weight:"200 1000"}).load().then(function(o){r.fonts.add(o),n()},function(){t<4?a(t,function(){e(t+1)}):n()})})(0)});function c(){var n=r.createElement("script");n.type="module",n.src="game.js"+(i?"?r="+i:""),n.onerror=function(){if(n.remove(),++i<5)return a(i,c);var e=r.getElementById("load");e&&(e.lastElementChild.textContent="Tap to try again",e.onclick=function(){location.reload()})},r.head.appendChild(n)}r.readyState==="loading"?r.addEventListener("DOMContentLoaded",c):c()})();
+</script>
+</head>
+<body>
+<div id="frame"><canvas id="cv"></canvas>
+<div id="stage">
+  <div id="dang"></div>
+  <div id="top">
+    <div id="prog"><i></i></div><b id="pct"></b>
+    <button id="gear" aria-label="Settings"><img src="img/i_gear.webp" alt=""></button>
+    <button id="cup" aria-label="Best stage"><img src="img/i_cup.webp" alt=""></button>
+    <div id="dots"></div><div id="name"></div>
+    <div id="wall" role="img" aria-label="How far the enemy still is"><u><i></i></u><img src="img/i_wall.webp" alt=""></div>
+    <div class="pill" id="cash"><img src="img/i_cash.webp" alt=""><b></b></div>
+    <div class="pill" id="gems"><img src="img/i_mine.webp" alt=""><b></b></div>
+  </div>
+  <div id="banner"></div>
+  <div id="side"></div>
+  <div id="cards"></div>
+  <div id="toast"></div>
+  <div id="veil"></div>
+  <div class="panel" id="preb"></div>
+  <div class="panel" id="pset"></div>
+  <div class="panel big" id="pweapon"></div>
+  <div class="panel big" id="pskin"></div>
+  <div id="pull"></div>
+  <div id="tap"><b>Shield Wall Valley</b><span>Tap to play</span></div>
+  <button id="skip">Skip</button>
+</div>
+<div id="load"><img src="img/i_rebirth.webp" alt=""><span>Loading</span></div></div>
+</body></html>
